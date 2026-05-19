@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>圖片轉 WebP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🖼️ 圖片轉 WebP</h1>
+            <p class="subtitle">快速轉換你的 JPG/PNG 為現代的 WebP 格式</p>
+        </div>
+
+        <div class="upload-area" id="uploadArea">
+            <div class="upload-content">
+                <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <h2>拖拽圖片到這裡</h2>
+                <p>或點擊選擇檔案</p>
+                <input type="file" id="fileInput" multiple accept=".jpg,.jpeg,.png,.JPG,.JPEG,.PNG" hidden>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <p>支持格式: JPG • JPEG • PNG</p>
+            <p>最多可上傳 50 張圖片</p>
+        </div>
+
+        <div class="images-grid" id="imagesGrid"></div>
+
+        <div class="action-bar" id="actionBar">
+            <button class="download-all-btn" id="downloadAllBtn">
+                ⬇️ 下載全部 (ZIP)
+            </button>
+            <span class="image-count" id="imageCount"></span>
+        </div>
+
+        <div class="footer">
+            <p>✨ 所有圖片都在你的瀏覽器本地處理，不會上傳到任何服務器</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip-utils/0.0.2/jszip-utils.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
